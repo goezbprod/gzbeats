@@ -237,7 +237,7 @@ const misBeats = [
     archivo: "audios/r91.mp3",
     vendido: false,
     tipo: "",
-    estado: "si",
+    estado: "no",
     img: "https://billboard.com.co/wp-content/uploads/2025/09/DUOS-REGGAETON.png"
   },
 
@@ -494,7 +494,7 @@ const misBeats = [
     vendido: false,
     tipo: "mejor",
     estado: "si",
-    img: "https://i.pinimg.com/736x/8c/05/e0/8c05e09cfde8d99321e6660a4e82d0b8.jpg"
+    img: "https://i.pinimg.com/236x/9f/31/07/9f3107bb98436353a783777896d43fd3.jpg"
   }
         ,
 
