@@ -553,8 +553,24 @@ const misBeats = [
     precioPro: "$17 USD (320 MXN)",
     archivo: "audios/HB2.mp3",
     vendido: false,
-    tipo: "mejor",
+    tipo: "reciente",
     estado: "si",
     img: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQvMn8YhxC5pfrdnvhAmusszQD6og-cfGVQ_7fjqwOrSr-bUVwwsyuLiYE&s=10"
+  }
+
+              ,
+
+  {
+    id: 39,
+    titulo: "Alucinaciones",
+    genre: "Belico",
+    bpm: 97,
+    precioBasico: "$12 USD ( $220MXN )",
+    precioPro: "$15 USD (290 MXN)",
+    archivo: "audios/HB3.mp3",
+    vendido: false,
+    tipo: "reciente",
+    estado: "si",
+    img: "https://i.etsystatic.com/51744291/r/il/1cd69e/6986625636/il_570xN.6986625636_85l2.jpg"
   }
 ];
