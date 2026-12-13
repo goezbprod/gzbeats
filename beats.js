@@ -306,7 +306,7 @@ const misBeats = [
     precioPro: "$17 USD ($320 MXN)",
     archivo: "audios/r95.mp3",
     vendido: false,
-    tipo: "mejor",
+    tipo: "",
     estado: "si",
     img: "https://i.pinimg.com/236x/ee/9e/41/ee9e412d4c6150422743d9cfbc080da0.jpg"
   },
@@ -366,7 +366,7 @@ const misBeats = [
     precioPro: "$17 USD ($320 MXN)",
     archivo: "audios/r99.mp3",
     vendido: false,
-    tipo: "reciente",
+    tipo: "",
     estado: "si",
     img: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTZNqbvgKTfdJH23D1qAKMNW9l3g2vgyeD-XjtQQvYPXzYgMwRKireQMO9V&s=10"
   }
@@ -382,7 +382,7 @@ const misBeats = [
     precioPro: "$17 USD ($320 MXN)",
     archivo: "audios/r101.mp3",
     vendido: false,
-    tipo: "reciente",
+    tipo: "",
     estado: "si",
     img: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSnpDz7AX_mWZNWvKpNstu6lyJ8ylvXO7hPOaT9gIr4e0cG2OxR8thBuXY&s=10"
   }
@@ -446,7 +446,7 @@ const misBeats = [
     precioPro: "$17 USD (320 MXN)",
     archivo: "audios/r105.mp3",
     vendido: false,
-    tipo: "reciente",
+    tipo: "",
     estado: "si",
     img: "https://i.pinimg.com/236x/66/9e/e6/669ee6d8167a4ee3b945d5a37e16b41c.jpg"
   }
@@ -492,7 +492,7 @@ const misBeats = [
     precioPro: "$17 USD (320 MXN)",
     archivo: "audios/escondidos.mp3",
     vendido: false,
-    tipo: "mejor",
+    tipo: "",
     estado: "si",
     img: "https://i.pinimg.com/236x/9f/31/07/9f3107bb98436353a783777896d43fd3.jpg"
   }
@@ -511,5 +511,50 @@ const misBeats = [
     estado: "si",
     img: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQqFf1eMVB-vJZHkPj--x1dUKviCs2HxuQR1io0FBW9BejFDDyi0nAovWM&s=10"
   }
+        ,
 
+  {
+    id: 36,
+    titulo: "Por el mundo",
+    genre: "Reggaeton",
+    bpm: 92,
+    precioBasico: "$13 USD ( $240MXN )",
+    precioPro: "$17 USD (320 MXN)",
+    archivo: "audios/r108.mp3",
+    vendido: false,
+    tipo: "reciente",
+    estado: "si",
+    img: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQbwW-_zCl_lh2-NEZCRRoKIRAPZwOjEdsHnAU5HHFMHi6nEZZJtQ1dfwQ&s=10"
+  }
+          ,
+
+  {
+    id: 37,
+    titulo: "Noche Dubai",
+    genre: "Belico",
+    bpm: 100,
+    precioBasico: "$13 USD ( $240MXN )",
+    precioPro: "$17 USD (320 MXN)",
+    archivo: "audios/HB1.mp3",
+    vendido: false,
+    tipo: "reciente",
+    estado: "si",
+    img: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTCVzDdZjI0iRqEhsPJW3CgiKhYZJTi6-LalOyZQWYQu0GFxisWDz_HiSk4&s=10"
+  }
+
+            ,
+
+  {
+    id: 38,
+    titulo: "El Diablo",
+    genre: "Belico",
+    bpm: 95,
+    precioBasico: "$12 USD ( $220MXN )",
+    precioPro: "$17 USD (320 MXN)",
+    archivo: "audios/HB2.mp3",
+    vendido: false,
+    tipo: "mejor",
+    estado: "si",
+    img: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQvMn8YhxC5pfrdnvhAmusszQD6og-cfGVQ_7fjqwOrSr-bUVwwsyuLiYE&s=10"
+  }
 ];
