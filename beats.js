@@ -278,7 +278,7 @@ const misBeats = [
     precioPro: "$22 USD ($400 MXN)",
     archivo: "audios/r93.mp3",
     vendido: false,
-    tipo: "",
+    tipo: "mejor",
     estado: "si",
     img: "https://www.toptrendsguide.com/wp-content/uploads/2022/08/Hottest-Instagram-Models.jpg"
   },
@@ -554,7 +554,7 @@ const misBeats = [
     archivo: "audios/HB2.mp3",
     vendido: false,
     tipo: "reciente",
-    estado: "si",
+    estado: "no",
     img: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQvMn8YhxC5pfrdnvhAmusszQD6og-cfGVQ_7fjqwOrSr-bUVwwsyuLiYE&s=10"
   }
 
