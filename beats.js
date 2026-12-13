@@ -589,5 +589,32 @@ const misBeats = [
     estado: "si",
     img: "https://i.etsystatic.com/51744291/r/il/1cd69e/6986625636/il_570xN.6986625636_85l2.jpg"
   }
-
+,
+    {
+    id: 41,
+    titulo: "Quimica",
+    genre: "Reggaeton",
+    bpm: 92,
+    precioBasico: "$8 USD ( $160MXN )",
+    precioPro: "$11 USD (220 MXN)",
+    archivo: "audios/r109.mp3",
+    vendido: false,
+    tipo: "mejor",
+    estado: "si",
+    img: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQIAeNcG1U2CaKesMQ7wFbOqugPfyupdNKcAgyUsJYDbJR98F7T-a5QzXE&s=10"
+  }
+  ,
+    {
+    id: 42,
+    titulo: "La soledad",
+    genre: "Reggaeton",
+    bpm: 94,
+    precioBasico: "$12 USD ( $220MXN )",
+    precioPro: "$15 USD (290 MXN)",
+    archivo: "audios/r110.mp3",
+    vendido: false,
+    tipo: "mejor",
+    estado: "si",
+    img: "https://i.pinimg.com/originals/c2/67/cd/c267cd04f6a79de572ded0775d994d12.jpg"
+  }
 ];
